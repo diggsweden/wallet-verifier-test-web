@@ -5,7 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.1.21] - 2026-11-25
+## [0.1.22] - 2026-12-10
+
+### Changed
+
+- Migrate workflows to forge-ci
+- Migrate checks to nanolinter
+- Feat/show service configuration (#177)
+
+## [0.1.21] - 2026-11-26
 
 ### Added
 
@@ -26,7 +34,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Sync package lock
-
 
 ## [0.1.19] - 2026-11-04
 
@@ -49,13 +56,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Configure renovate to run npm install twice
 - Sync npm package lock
 
-
 ## [0.1.18] - 2026-10-19
 
 ### Changed
 
 - Use response mode direct_post.jwt
-
 
 ## [0.1.17] - 2026-10-14
 
@@ -70,7 +75,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Create a realistic grocery scenario
 - Create a realistic vaccination scenario
 
-
 ## [0.1.16] - 2026-10-13
 
 ### Changed
@@ -84,7 +88,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Sync package lock
-
 
 ## [0.1.15] - 2026-10-07
 
@@ -102,7 +105,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Sync package lock
 - Sync package lock
 
-
 ## [0.1.14] - 2026-09-15
 
 ### Changed
@@ -112,7 +114,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Use global fetch to retrieve verifier status
 - Reset state before each test instead of after
 - Update dependency vitest to v4.1.11 [security] (#159)
-
 
 ## [0.1.13] - 2026-09-08
 
@@ -128,7 +129,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Cover client logger console output
 - Log to browser console instead of node streams
-
 
 ## [0.1.12] - 2026-08-27
 
@@ -148,7 +148,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Remove mise paranoid setting
 
-
 ## [0.1.11] - 2026-08-25
 
 ### Changed
@@ -160,7 +159,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Sync package lock file
 
-
 ## [0.1.10] - 2026-08-04
 
 ### Changed
@@ -168,7 +166,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update payload structure for eudi backend v0.11.0 (#148)
 - Update dependency postcss to v8.5.23 [security] (#149)
 - Update dependency postcss to v8.5.18 [security] (#145)
-
 
 ## [0.1.9] - 2026-07-20
 
@@ -181,7 +178,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Update package lock after renovate changes
-
 
 ## [0.1.8] - 2026-07-10
 
@@ -196,7 +192,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 - Remove depreacted npm setting 'always-auth'
-
 
 ## [0.1.7] - 2026-07-09
 
@@ -219,7 +214,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Restrict HTTP upgrade to websockets only
 - Exclude test sources from OpenGrep scanning
 - Exclude GitHub workflow files from OpenGrep scanning
-
 
 ## [0.1.6] - 2026-07-01
 
@@ -252,7 +246,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Use main version of reusable integration script
 - Bump reusable integration workflow
 
-
 ## [0.1.5] - 2026-04-10
 
 ### Changed
@@ -268,7 +261,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Bump release-dev-workflow to 2.7.6
 
-
 ## [0.1.4] - 2026-03-25
 
 ### Added
@@ -279,14 +271,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Scorecard should not have ref field
 
-
 ## [0.1.3] - 2026-03-23
 
 ### Changed
 
 - Use reuseable ci v2.7.3
 - Upgrade to reusable-ci 2.7.1
-
 
 ## [0.1.2] - 2026-03-18
 
@@ -304,20 +294,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Merge pull request #113 from diggsweden/feat/address-query
 - Update matcentralen DCQL query with address
 
-
 ## [0.1.1] - 2026-03-10
 
 ### Changed
 
 - Bump workflows to use reusable-ci v2.6.1 (#112)
 
-
 ## [0.1.0] - 2026-03-10
 
 ### Changed
 
 - Multiple demo apps support
-
 
 ## [0.0.10] - 2026-02-19
 
@@ -334,7 +321,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update nginx:alpine docker digest to 1d13701 (#93)
 - Migrate config renovate.json (#95)
 
-
 ## [0.0.9] - 2026-02-11
 
 ### Added
@@ -345,7 +331,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Migrate dependency happy-dom to v20 [security] (#101)
-
 
 ## [0.0.8] - 2026-01-26
 
@@ -363,7 +348,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Correct lintwarning justfile mise
 - Correct lintwarnings for docs, container,nvmrc
 
-
 ## [0.0.7] - 2025-12-11
 
 ### Changed
@@ -378,7 +362,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update dependency tailwindcss to v4.1.14 (#92)
 - Update dependency typescript to v5.9.3 (#91)
 - Update docker/login-action action to v3.6.0 (#90)
-
 
 ## [0.0.6] - 2025-09-22
 
@@ -600,36 +583,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Exclude false positive gitleak (#6)
 
-[0.1.21]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.20..v0.1.21
-[0.1.20]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.19..v0.1.20
-[0.1.19]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.18..v0.1.19
-[0.1.18]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.17..v0.1.18
-[0.1.17]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.16..v0.1.17
-[0.1.16]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.15..v0.1.16
-[0.1.15]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.14..v0.1.15
-[0.1.14]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.13..v0.1.14
-[0.1.13]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.12..v0.1.13
-[0.1.12]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.11..v0.1.12
-[0.1.11]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.10..v0.1.11
-[0.1.10]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.9..v0.1.10
-[0.1.9]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.8..v0.1.9
-[0.1.8]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.7..v0.1.8
-[0.1.7]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.6..v0.1.7
-[0.1.6]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.5..v0.1.6
-[0.1.5]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.4..v0.1.5
-[0.1.4]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.3..v0.1.4
-[0.1.3]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.2..v0.1.3
-[0.1.2]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.1..v0.1.2
-[0.1.1]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.1.0..v0.1.1
-[0.1.0]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.0.10..v0.1.0
-[0.0.10]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.0.9..v0.0.10
-[0.0.9]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.0.8..v0.0.9
-[0.0.8]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.0.7..v0.0.8
-[0.0.7]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.0.6..v0.0.7
-[0.0.6]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.0.5..v0.0.6
-[0.0.5]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.0.4..v0.0.5
-[0.0.4]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.0.3..v0.0.4
-[0.0.3]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.0.2..v0.0.3
-[0.0.2]: https://github.com/diggsweden/wallet-verifier-test-web/compare/v0.0.1..v0.0.2
 
 <!-- generated by git-cliff -->
