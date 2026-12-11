@@ -26,9 +26,7 @@ artifacts:
     working-directory: .
     build-type: application
     config:
-      # The project's Node version. Forge CI builds and packs this artifact
-      # in the runtime image the workflow passes as runtime-image-node, and
-      # the only one it ships today is Node 24.
+      # The project's Node version, matching the Node 26 runtime image.
       node-version: 26
 
 containers:
