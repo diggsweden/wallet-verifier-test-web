@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   integration-test:
-    uses: diggsweden/wallet-ecosystem/.github/workflows/reusable-integration.yml@main
+    uses: diggsweden/wallet-ecosystem/.github/workflows/reusable-integration.yml@94f683bdd24c7ec0faacd2f5d2ffdc3c25c2d521 # main
     with:
       service-name: demo-verifier
       service-repo: ${{ github.repository }}
